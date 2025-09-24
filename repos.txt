@@ -1,0 +1,6 @@
+# repository URLs
+https://github.com/dandi/dandi-archive
+https://github.com/dandi/dandi-schema
+https://github.com/dandi/dandi-cli
+https://github.com/dandi/dandi-hub
+https://github.com/dandi/dandi-docs
