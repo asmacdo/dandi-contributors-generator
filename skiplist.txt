@@ -1,0 +1,16 @@
+# Emails to exclude from contributors output (exact match, one per line).
+dandibot@mit.edu
+team@dandiarchive.org
+56163584+dandibot@users.noreply.github.com
+49699333+dependabot[bot]@users.noreply.github.com
+198982749+Copilot@users.noreply.github.com
+66853113+pre-commit-ci[bot]@users.noreply.github.com
+29139614+renovate[bot]@users.noreply.github.com
+auto@nil
+noreply@anthropic.com
+41385986+yarikoptic-gitmate@users.noreply.github.com
+root@ip-172-31-38-159.us-east-2.compute.internal
+dandi@mit.edu
+github-actions@github.com
+lgtm-migrator@users.noreply.github.com
+fake@example.com

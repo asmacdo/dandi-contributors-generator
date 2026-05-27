@@ -46,6 +46,63 @@ def get_contributors_from_repo(repo_path: str) -> List[Dict]:
 
     return list(contributors.values())
 
+def load_skiplist(path: str = "skiplist.txt") -> Set[str]:
+    """Load a set of emails to exclude (exact match). Missing file -> empty set."""
+    skiplist_file = Path(path)
+    if not skiplist_file.exists():
+        return set()
+    with open(skiplist_file, 'r') as f:
+        return {line.strip() for line in f
+                if line.strip() and not line.startswith('#')}
+
+
+def load_aliases(path: str = "aliases.json") -> Dict[str, List[str]]:
+    """Load name->emails aliases. Missing file -> empty dict.
+
+    Each key is a canonical (real) display name; the value lists every email
+    that belongs to that person.
+    """
+    aliases_file = Path(path)
+    if not aliases_file.exists():
+        return {}
+    with open(aliases_file, 'r') as f:
+        return json.load(f)
+
+
+def apply_aliases(contributors: List[Dict],
+                  aliases: Dict[str, List[str]]) -> List[Dict]:
+    """Merge a person's multiple emails into one entry and override their name.
+
+    Contributors whose email is listed under a canonical name are merged
+    together, summing commits, and their displayed name is replaced with that
+    canonical name. The first email listed for the person is kept as the
+    representative email.
+    """
+    email_to_name = {email: name
+                     for name, emails in aliases.items()
+                     for email in emails}
+
+    merged: Dict[str, Dict] = {}
+    for c in contributors:
+        canonical = email_to_name.get(c['email'])
+        if canonical is not None:
+            key = canonical
+            name = canonical
+            email = aliases[canonical][0]
+        else:
+            key = c['email']
+            name = c['name']
+            email = c['email']
+
+        if key in merged:
+            merged[key]['commits'] += c['commits']
+        else:
+            merged[key] = {'name': name, 'email': email, 'commits': c['commits']}
+
+    # Merging changed commit totals, so re-sort.
+    return sorted(merged.values(), key=lambda x: x['commits'], reverse=True)
+
+
 def deduplicate_contributors(all_contributors: List[Dict]) -> List[Dict]:
     """Deduplicate contributors across multiple repos."""
     unique_contributors = {}
@@ -122,6 +179,21 @@ def main():
     # Deduplicate contributors
     unique_contributors = deduplicate_contributors(all_contributors)
 
+    # Filter out skiplisted emails (e.g. bots)
+    skiplist = load_skiplist()
+    if skiplist:
+        before = len(unique_contributors)
+        unique_contributors = [c for c in unique_contributors
+                               if c['email'] not in skiplist]
+        print(f"Skiplist removed {before - len(unique_contributors)} contributor(s)")
+
+    # Merge multiple emails per person and override display names
+    aliases = load_aliases()
+    if aliases:
+        before = len(unique_contributors)
+        unique_contributors = apply_aliases(unique_contributors, aliases)
+        print(f"Aliases merged {before - len(unique_contributors)} duplicate entr(ies)")
+
     # Generate output
     markdown = generate_markdown(unique_contributors)
 
@@ -135,7 +207,7 @@ def main():
     # Also save as JSON for programmatic use
     json_file = "contributors.json"
     with open(json_file, 'w') as f:
-        json.dump(unique_contributors, f, indent=2)
+        json.dump(unique_contributors, f, indent=2, ensure_ascii=False)
     print(f"Also saved as {json_file}")
 
 if __name__ == "__main__":
