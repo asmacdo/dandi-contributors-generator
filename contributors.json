@@ -1,8 +1,8 @@
 [
   {
-    "name": "Yaroslav Halchenko",
+    "name": "Yaroslav O. Halchenko",
     "email": "debian@onerussian.com",
-    "commits": 2342
+    "commits": 2666
   },
   {
     "name": "Daniel Chiquito",
@@ -17,27 +17,32 @@
   {
     "name": "Jacob Nesbitt",
     "email": "jjnesbitt2@gmail.com",
-    "commits": 1322
+    "commits": 1468
   },
   {
     "name": "Mike VanDenburgh",
     "email": "michael.vandenburgh@kitware.com",
-    "commits": 1321
+    "commits": 1344
   },
   {
     "name": "Satrajit Ghosh",
     "email": "satra@mit.edu",
-    "commits": 700
+    "commits": 729
   },
   {
     "name": "Mike VanDenburgh",
     "email": "37340715+mvandenburgh@users.noreply.github.com",
-    "commits": 601
+    "commits": 614
+  },
+  {
+    "name": "Brian Helba",
+    "email": "brian.helba@kitware.com",
+    "commits": 525
   },
   {
     "name": "Austin Macdonald",
     "email": "austin@dartmouth.edu",
-    "commits": 475
+    "commits": 481
   },
   {
     "name": "Horea Christian",
@@ -45,39 +50,39 @@
     "commits": 448
   },
   {
-    "name": "Brian Helba",
-    "email": "brian.helba@kitware.com",
-    "commits": 425
-  },
-  {
     "name": "Roni Choudhury",
     "email": "roni.choudhury@kitware.com",
-    "commits": 338
-  },
-  {
-    "name": "Satrajit Ghosh",
-    "email": "satrajit.ghosh@gmail.com",
-    "commits": 312
-  },
-  {
-    "name": "dandibot",
-    "email": "dandibot@mit.edu",
-    "commits": 252
-  },
-  {
-    "name": "Kabilar Gunalan",
-    "email": "kabi@mit.edu",
-    "commits": 239
-  },
-  {
-    "name": "Roni Choudhury",
-    "email": "2903332+waxlamp@users.noreply.github.com",
-    "commits": 232
+    "commits": 367
   },
   {
     "name": "Ben Dichter",
     "email": "ben.dichter@gmail.com",
-    "commits": 216
+    "commits": 341
+  },
+  {
+    "name": "Satrajit Ghosh",
+    "email": "satrajit.ghosh@gmail.com",
+    "commits": 314
+  },
+  {
+    "name": "Isaac To",
+    "email": "isaac.chun.to@gmail.com",
+    "commits": 300
+  },
+  {
+    "name": "Dandi Bot",
+    "email": "dandibot@mit.edu",
+    "commits": 292
+  },
+  {
+    "name": "Kabilar Gunalan",
+    "email": "kabi@mit.edu",
+    "commits": 286
+  },
+  {
+    "name": "Roni Choudhury",
+    "email": "2903332+waxlamp@users.noreply.github.com",
+    "commits": 241
   },
   {
     "name": "Dorota Jarecka",
@@ -85,24 +90,24 @@
     "commits": 207
   },
   {
-    "name": "Isaac To",
-    "email": "isaac.chun.to@gmail.com",
-    "commits": 169
-  },
-  {
     "name": "Dan LaManna",
     "email": "dan.lamanna@kitware.com",
-    "commits": 153
+    "commits": 157
   },
   {
     "name": "DANDI Bot",
     "email": "team@dandiarchive.org",
-    "commits": 153
+    "commits": 155
   },
   {
     "name": "Dan LaManna",
     "email": "danlamanna@users.noreply.github.com",
-    "commits": 107
+    "commits": 110
+  },
+  {
+    "name": "dependabot[bot]",
+    "email": "49699333+dependabot[bot]@users.noreply.github.com",
+    "commits": 94
   },
   {
     "name": "Aaron Kanzer",
@@ -115,14 +120,14 @@
     "commits": 93
   },
   {
+    "name": "Cody Baker",
+    "email": "51133164+CodyCBakerPhD@users.noreply.github.com",
+    "commits": 85
+  },
+  {
     "name": "Mike Grauer",
     "email": "michael.grauer@kitware.com",
     "commits": 84
-  },
-  {
-    "name": "dependabot[bot]",
-    "email": "49699333+dependabot[bot]@users.noreply.github.com",
-    "commits": 80
   },
   {
     "name": "John T. Wodder II",
@@ -140,19 +145,19 @@
     "commits": 68
   },
   {
+    "name": "copilot-swe-agent[bot]",
+    "email": "198982749+Copilot@users.noreply.github.com",
+    "commits": 61
+  },
+  {
     "name": "Mary Elise Dedicke",
     "email": "73657255+melster1010@users.noreply.github.com",
     "commits": 59
   },
   {
-    "name": "Vincent Aranega",
+    "name": "aranega",
     "email": "vincent.aranega@gmail.com",
-    "commits": 46
-  },
-  {
-    "name": "Cody Baker",
-    "email": "51133164+CodyCBakerPhD@users.noreply.github.com",
-    "commits": 42
+    "commits": 48
   },
   {
     "name": "Bhavya Kandimalla",
@@ -160,9 +165,19 @@
     "commits": 42
   },
   {
+    "name": "pre-commit-ci[bot]",
+    "email": "66853113+pre-commit-ci[bot]@users.noreply.github.com",
+    "commits": 39
+  },
+  {
+    "name": "Isaac To",
+    "email": "candleindark@users.noreply.github.com",
+    "commits": 37
+  },
+  {
     "name": "jtomeck",
     "email": "jared.tomeck@kitware.com",
-    "commits": 39
+    "commits": 37
   },
   {
     "name": "Michael Nagler",
@@ -180,19 +195,19 @@
     "commits": 31
   },
   {
-    "name": "pre-commit-ci[bot]",
-    "email": "66853113+pre-commit-ci[bot]@users.noreply.github.com",
-    "commits": 29
-  },
-  {
     "name": "Kabilar Gunalan",
     "email": "kabilar.gunalan@gmail.com",
-    "commits": 25
+    "commits": 28
+  },
+  {
+    "name": "renovate[bot]",
+    "email": "29139614+renovate[bot]@users.noreply.github.com",
+    "commits": 22
   },
   {
     "name": "aaronkanzer",
     "email": "36093535+aaronkanzer@users.noreply.github.com",
-    "commits": 23
+    "commits": 21
   },
   {
     "name": "auto",
@@ -208,11 +223,6 @@
     "name": "Zach Mullen",
     "email": "zach.mullen@kitware.com",
     "commits": 16
-  },
-  {
-    "name": "Isaac To",
-    "email": "candleindark@users.noreply.github.com",
-    "commits": 14
   },
   {
     "name": "Jeremy Magland",
@@ -245,6 +255,16 @@
     "commits": 12
   },
   {
+    "name": "Claude",
+    "email": "noreply@anthropic.com",
+    "commits": 11
+  },
+  {
+    "name": "GitMate for @yarikoptic",
+    "email": "41385986+yarikoptic-gitmate@users.noreply.github.com",
+    "commits": 10
+  },
+  {
     "name": "Mary Salvi",
     "email": "40494088+marySalvi@users.noreply.github.com",
     "commits": 9
@@ -257,6 +277,11 @@
   {
     "name": "Jelly Wang",
     "email": "59888938+JellyWang-3@users.noreply.github.com",
+    "commits": 7
+  },
+  {
+    "name": "Cody Baker",
+    "email": "cody.c.baker.phd@gmail.com",
     "commits": 7
   },
   {
@@ -275,11 +300,6 @@
     "commits": 5
   },
   {
-    "name": "Cody Baker",
-    "email": "cody.c.baker.phd@gmail.com",
-    "commits": 5
-  },
-  {
     "name": "Kyle Meyer",
     "email": "kyle@kyleam.com",
     "commits": 4
@@ -293,6 +313,16 @@
     "name": "root",
     "email": "root@ip-172-31-38-159.us-east-2.compute.internal",
     "commits": 4
+  },
+  {
+    "name": "Nicole Tregoning",
+    "email": "nicole.tregoning@jhuapl.edu",
+    "commits": 3
+  },
+  {
+    "name": "Aaron Kanzer",
+    "email": "aaronkanzer@Aarons-MacBook-Pro-2.local",
+    "commits": 3
   },
   {
     "name": "Deepika Ghodki",
@@ -320,6 +350,21 @@
     "commits": 3
   },
   {
+    "name": "Heberto Mayorquin",
+    "email": "h.mayorquin@gmail.com",
+    "commits": 2
+  },
+  {
+    "name": "kevinzunigacuellar",
+    "email": "kevinzunigacuellar@gmail.com",
+    "commits": 2
+  },
+  {
+    "name": "github-actions",
+    "email": "github-actions@github.com",
+    "commits": 2
+  },
+  {
     "name": "Ryan Ly",
     "email": "rly@lbl.gov",
     "commits": 2
@@ -330,13 +375,13 @@
     "commits": 2
   },
   {
-    "name": "Aaron Kanzer",
-    "email": "aaronkanzer@dhcp-10-29-186-193.dyn.MIT.EDU",
+    "name": "William Allen",
+    "email": "william.allen@kitware.com",
     "commits": 1
   },
   {
     "name": "Aaron Kanzer",
-    "email": "aaronkanzer@Aarons-MacBook-Pro-2.local",
+    "email": "aaronkanzer@dhcp-10-29-186-193.dyn.MIT.EDU",
     "commits": 1
   },
   {
@@ -362,16 +407,6 @@
   {
     "name": "Dandi Bot",
     "email": "56163584+dandibot@users.noreply.github.com",
-    "commits": 1
-  },
-  {
-    "name": "GitMate for @yarikoptic",
-    "email": "41385986+yarikoptic-gitmate@users.noreply.github.com",
-    "commits": 1
-  },
-  {
-    "name": "github-actions",
-    "email": "github-actions@github.com",
     "commits": 1
   },
   {
@@ -415,8 +450,8 @@
     "commits": 1
   },
   {
-    "name": "kabilar",
-    "email": "kabilar@users.noreply.github.com",
+    "name": "yarikoptic",
+    "email": "yarikoptic@users.noreply.github.com",
     "commits": 1
   },
   {
